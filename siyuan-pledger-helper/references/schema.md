@@ -1,4 +1,4 @@
-# Pledger 飞书 AI 导入数据契约
+# siyuan-pledger 飞书 AI 导入数据契约
 
 以本仓库 `src/services/aiImportService.ts` 为最终依据。文档根层级文本块可放单个 JSON 对象、对象数组，或 `json` 代码块。本技能每条记录使用独立块，便于定位和纠正。
 
