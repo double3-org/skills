@@ -1,9 +1,12 @@
 ---
 name: siyuan-pledger-helper
-description: 从支付账单、微信支付宝资产页或证券账户截图提取记录，生成思源 siyuan-pledger 可导入的 JSON，并写入指定飞书新版云文档。
+disable-model-invocation: true
+description: 仅在用户明确点名手动调用 siyuan-pledger-helper 时使用。从支付账单、微信支付宝资产页或证券账户截图提取记录，生成思源 siyuan-pledger 可导入的 JSON，并写入指定飞书新版云文档。不要根据截图内容或任务相似性自动触发。
 ---
 
 # siyuan-pledger-helper
+
+仅当用户在当前请求中明确手动调用 `siyuan-pledger-helper` 时执行本技能。上传账单或资产截图、提及思源账本、或提出相似任务均不构成调用。
 
 本技能适用于 Codex、豆包等能看图并操作飞书文档的智能体。所有说明和反馈使用中文。首次使用先按 [安装说明](references/install.md) 完成配置；处理图片前读取 [数据契约](references/schema.md)。
 
